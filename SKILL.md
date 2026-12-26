@@ -71,15 +71,11 @@ Turn a user idea or reference into a production-ready prompt pack. Prefer concre
 
 Use when the user asks for a character, reference sheet, portfolio, or recurring identity.
 
-Always include:
-- Character description: age range, ethnicity if relevant, build, face, hair, expression, emotional state
-- Outfit and props
-- Personality and narrative role
-- Background/setting context
-- Portfolio layout: front portrait, 3/4 portrait, side profile, full body, expression studies
-- Positive prompt
-- Negative prompt
-- Complete one-piece prompt
+Use a concise, image-first output by default: the character sheet, a short identity lock, and one reusable prompt with a compact negative prompt. Do not attach the full video-prompt pack or repeat positive and complete prompts unless requested.
+
+Read [references/character-portfolio-template.md](references/character-portfolio-template.md) for the user's preferred visual layout: hero portrait, zoomed-out outfit turnarounds, zoomed-in hair/eye details, and clearly distinct expressions. Keep identity fixed across distances and expressions. Include a compact labeled color palette by default; pose studies are optional when space permits.
+
+Describe visible traits; treat unseen views and clothing as extrapolations. Preserve user-stated age without assigning it to other reference subjects. Use story role and setting only when relevant to the request.
 
 ### Video Prompt
 
