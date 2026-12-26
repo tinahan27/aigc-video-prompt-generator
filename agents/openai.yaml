@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIGC Video Prompt Generator"
+  short_description: "Generate cinematic AIGC video prompt packs"
+  default_prompt: "Use $aigc-video-prompt-generator to turn my idea or reference into a character portfolio, shot timeline, positive prompt, negative prompt, and complete AIGC video prompt."
